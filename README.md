@@ -5,8 +5,5 @@ La lista doblemente enlazada es mas o menos buena porque puedes ir para adelante
 2. Consecuencias de ignorar la eficiencia en algoritmos
 Si no te importa la eficiencia, tus programas van a ser muy lentos y van a consumir muchos recursos. Esto es malo porque los usuarios se van a desesperar y van a cerrar el programa. Además, si el programa consume muchos recursos, puede hacer que el sistema operativo se bloquee o se vuelva inestable. Asi que es importante pensar en la eficiencia cuando estás diseñando tus algoritmos.
 
-Puedes agregar más secciones según sea necesario, como:
 
-- Cómo funciona: Explica de manera sencilla cómo funciona la lista doblemente enlazada.
-- Ventajas y desventajas: Enumera las ventajas y desventajas de usar una lista doblemente enlazada.
-- Ejemplos: Proporciona algunos ejemplos de cómo se puede usar la lista doblemente enlazada en un programa.
+
